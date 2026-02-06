@@ -1,0 +1,69 @@
+{
+  "messages": {
+    "ackReactionScope": "group-mentions"
+  },
+  "agents": {
+    "defaults": {
+      "maxConcurrent": 4,
+      "subagents": {
+        "maxConcurrent": 8
+      },
+      "compaction": {
+        "mode": "safeguard"
+      },
+      "workspace": "/home/jules/.openclaw/workspace",
+      "models": {
+        "openrouter/arcee-ai/trinity-large-preview:free": {
+          "alias": "Trinity"
+        }
+      },
+      "model": {
+        "primary": "openrouter/arcee-ai/trinity-large-preview:free"
+      }
+    }
+  },
+  "gateway": {
+    "mode": "local",
+    "auth": {
+      "mode": "token",
+      "token": "c44c675e645d29ef4e572ef0107f9662d445d7ac3fd5ea8d"
+    },
+    "port": 18789,
+    "bind": "lan",
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "auth": {
+    "profiles": {
+      "openrouter:default": {
+        "provider": "openrouter",
+        "mode": "api_key"
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "telegram": {
+        "enabled": true
+      }
+    }
+  },
+  "channels": {
+    "telegram": {
+      "enabled": true,
+      "botToken": "8188281542:AAGDLtNrXyzCUM7A4Bnk7MoyENK63kBFoPs"
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-02-06T23:09:23.147Z",
+    "lastRunVersion": "2026.2.3-1",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local"
+  },
+  "meta": {
+    "lastTouchedVersion": "2026.2.3-1",
+    "lastTouchedAt": "2026-02-06T23:09:23.155Z"
+  }
+}
